@@ -1,5 +1,7 @@
 /* ── Reset ────────────────────────────────────────────── */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -7,21 +9,21 @@
 
 /* ── Tokens ───────────────────────────────────────────── */
 :root {
-  --bg:       #edeae4;
-  --text:     #111111;
-  --muted:    #767676;
-  --link:     #0057d8;
-  --border:   #e4e4e4;
-  --font:     'Raleway', sans-serif;
-  --font-ui:  'Raleway', sans-serif;
+  --bg: #edeae4;
+  --text: #111111;
+  --muted: #767676;
+  --link: #0057d8;
+  --border: #e4e4e4;
+  --font: 'Raleway', sans-serif;
+  --font-ui: 'Raleway', sans-serif;
 }
 
 html.dark {
-  --bg:       #0f0f0f;
-  --text:     #e8e8e8;
-  --muted:    #888;
-  --link:     #6aabff;
-  --border:   #2a2a2a;
+  --bg: #0f0f0f;
+  --text: #e8e8e8;
+  --muted: #888;
+  --link: #6aabff;
+  --border: #2a2a2a;
 }
 
 /* ── Base ─────────────────────────────────────────────── */
@@ -119,6 +121,16 @@ section {
 }
 
 /* ── About ────────────────────────────────────────────── */
+.profile-photo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 5% top;
+  display: block;
+  margin-bottom: 1.25rem;
+}
+
 #about p {
   margin-bottom: 0.75rem;
   max-width: 58ch;
