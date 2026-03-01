@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andrew Hwang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="/" class="site-name">Andrew Hwang</a>
+      <button id="dark-toggle" aria-label="Toggle dark mode">
+        <span class="toggle-icon">◐</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <!-- About -->
+      <section id="about">
+        <p>
+          I'm a graduate student at NYU's Tandon School of Engineering, pursuing an
+          M.S. in Urban Data Science (a.k.a. Applied Urban Science and Informatics). My work sits at the intersection
+          of AI, causal inference, and urban systems — studying how technology shapes the
+          way people move, work, and live in cities.
+        </p>
+        <p class="about-more" id="about-more" hidden>
+          Before NYU, I spent several years in industry — leading business development
+          and investor relations at Barogo, a leading Korean last-mile delivery startup,
+          consulting on international trade strategy at KPMG, and serving as an
+          interpretation officer (1st Lieutenant) in the Republic of Korea Army. I hold
+          a B.Com. Honours in Investment Management from the University of Pretoria,
+          South Africa.
+        </p>
+        <button class="expand-btn" id="expand-btn" aria-expanded="false">
+          More ↓
+        </button>
+      </section>
+
+      <!-- Research -->
+      <section id="projects">
+        <h2>Research</h2>
+        <ul class="item-list">
+          <li>
+            <span class="item-title">Impact of Tech related Master's Degree on People's Career Mobility</span>
+            <span class="item-meta">2025</span>
+            <p class="item-desc">
+              Investigating how tech-related Master's degrees affect individual career mobility
+              using LinkedIn data, causal inference methods (PSM, DID, Metalearners), and a
+              novel skill-based AI Exposure score. NYU Resilient Urban Networks Lab.
+            </p>
+          </li>
+          <li>
+            <span class="item-title">Virtual Reality Study of Right-Turn Conflicts at Intersections</span>
+            <span class="item-meta">2025</span>
+            <p class="item-desc">
+              Designing VR-based behavioral experiments to analyze vehicle–pedestrian conflicts
+              at NYC intersections. Applies computer vision to extract trajectories from real
+              footage and integrates them into a Unity simulation for IRB-approved human-subject
+              experiments. NYU Simspace Lab.
+            </p>
+          </li>
+          <li>
+            <span class="item-title">The New Travel Agent: How Recommendation Systems Steer Urban Leisure</span>
+            <span class="item-meta">2025</span>
+            <p class="item-desc">
+              Studying how LLM-based recommendation systems influence urban travel behavior.
+              Generated large-scale destination data using 288 synthetically-created user personas
+              via Portkey AI Gateway and JupyterHub. NYU Resilient Urban Networks Lab.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>
+          I'm reachable at <a href="mailto:yh5975@nyu.edu">yh5975@nyu.edu</a> or on <a
+            href="https://www.linkedin.com/in/younghwang9074/" target="_blank" rel="noopener">LinkedIn</a>.
+        </p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© 2026 Andrew Hwang</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
