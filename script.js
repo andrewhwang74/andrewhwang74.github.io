@@ -37,14 +37,3 @@ window.addEventListener('scroll', () => {
   clearTimeout(hideTimer);
   hideTimer = setTimeout(() => header.classList.remove('hidden'), 2000);
 }, { passive: true });
-
-// ── Expandable bio ─────────────────────────────────────
-const expandBtn = document.getElementById('expand-btn');
-const moreText  = document.getElementById('about-more');
-
-expandBtn.addEventListener('click', () => {
-  const expanded = expandBtn.getAttribute('aria-expanded') === 'true';
-  moreText.hidden = expanded;
-  expandBtn.setAttribute('aria-expanded', String(!expanded));
-  expandBtn.textContent = expanded ? 'More ↓' : 'Less ↑';
-});

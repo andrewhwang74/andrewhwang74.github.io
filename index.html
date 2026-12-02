@@ -4,102 +4,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Andrew Hwang</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <title>Welcome! - Andrew Hwang</title>
+  <link rel="stylesheet" href="styles.css?v=3" />
+  <script>
+    (function () {
+      var s = localStorage.getItem('darkMode');
+      var dark = s !== null ? s === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
 </head>
 
 <body>
   <header id="site-header">
-    <div class="header-inner">
-      <a href="/" class="site-name">Andrew Hwang</a>
+    <nav class="header-inner">
+      <a href="index.html" class="site-name">Andrew Hwang</a>
+      <a href="projects.html">Projects</a>
+      <a href="cv.html">CV</a>
       <button id="dark-toggle" aria-label="Toggle dark mode">
         <span class="toggle-icon">◐</span>
       </button>
-    </div>
+    </nav>
   </header>
 
-  <main>
-    <div class="container">
-
-      <!-- About -->
-      <section id="about">
-        <img src="profile.png" alt="Andrew Hwang" class="profile-photo" />
-        <p>
-          I'm a graduate student at NYU's Tandon School of Engineering, pursuing an
-          M.S. in Urban Data Science (a.k.a. Applied Urban Science and Informatics). My work sits at the intersection
-          of AI, causal inference, and urban systems — studying how technology shapes the
-          way people move, work, and live in cities.
-        </p>
-        <p class="about-more" id="about-more" hidden>
-          Before NYU, I spent several years in industry — leading business development
-          and investor relations at Barogo, a leading Korean last-mile delivery startup,
-          consulting on international trade strategy at KPMG, and serving as an
-          interpretation officer (1st Lieutenant) in the Republic of Korea Army. I hold
-          a B.Com. Honours in Investment Management from the University of Pretoria,
-          South Africa.
-        </p>
-        <button class="expand-btn" id="expand-btn" aria-expanded="false">
-          More ↓
-        </button>
-      </section>
-
-      <!-- Research -->
-      <section id="projects">
-        <h2>Research</h2>
-        <ul class="item-list">
-          <li>
-            <span class="item-title">Impact of Tech related Master's Degree on People's Career Mobility</span>
-            <span class="item-meta">2025</span>
-            <p class="item-desc">
-              Investigating how tech-related Master's degrees affect individual career mobility
-              using LinkedIn data, causal inference methods (PSM, DID, Metalearners), and a
-              novel skill-based AI Exposure score. NYU Resilient Urban Networks Lab.
-            </p>
-          </li>
-          <li>
-            <span class="item-title">Virtual Reality Study of Right-Turn Conflicts at Intersections</span>
-            <span class="item-meta">2025</span>
-            <p class="item-desc">
-              Designing VR-based behavioral experiments to analyze vehicle–pedestrian conflicts
-              at NYC intersections. Applies computer vision to extract trajectories from real
-              footage and integrates them into a Unity simulation for IRB-approved human-subject
-              experiments. NYU Simspace Lab.
-            </p>
-          </li>
-          <li>
-            <span class="item-title">The New Travel Agent: How Recommendation Systems Steer Urban Leisure</span>
-            <span class="item-meta">2025</span>
-            <p class="item-desc">
-              Studying how LLM-based recommendation systems influence urban travel behavior.
-              Generated large-scale destination data using 288 synthetically-created user personas
-              via Portkey AI Gateway and JupyterHub. NYU Resilient Urban Networks Lab.
-            </p>
-          </li>
+  <div class="layout">
+    <aside class="sidebar">
+      <img src="profile.png" alt="Andrew Hwang" class="profile-photo" />
+      <div class="sidebar-text">
+        <h3 class="author-name">Andrew Hwang</h3>
+        <p class="author-bio">Research Scholar at NYU</p>
+        <ul class="author-links">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Brooklyn, NY</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7v2h20V7L12 2zM4 11v7h3v-7H4zm6.5 0v7h3v-7h-3zM17 11v7h3v-7h-3zM2 20v2h20v-2H2z"/></svg><a href="https://www.takayabe.net/" target="_blank" rel="noopener">Resilient Urban Networks Lab</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v.4l-10 6.2L2 6.4V6a1 1 0 0 1 1-1zm-1 3.8V18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V8.8l-10 6.2-10-6.2z"/></svg><a href="mailto:yh5975@nyu.edu">Email</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.1c.5-1 1.9-1.9 3.8-1.9 4 0 4.8 2.5 4.8 5.9V21h-4v-5c0-1.3 0-2.9-1.8-2.9s-2.1 1.3-2.1 2.8V21h-4V9.75z"/></svg><a href="https://www.linkedin.com/in/younghwang9074/" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul>
-      </section>
+      </div>
+    </aside>
 
-      <!-- Contact -->
-      <section id="contact">
-        <h2>Contact</h2>
-        <p>
-          I'm reachable at <a href="mailto:yh5975@nyu.edu">yh5975@nyu.edu</a> or on <a
-            href="https://www.linkedin.com/in/younghwang9074/" target="_blank" rel="noopener">LinkedIn</a>.
-        </p>
-      </section>
-
-    </div>
-  </main>
+    <main>
+      <h1>Welcome!</h1>
+      <p>
+        I'm Andrew Hwang, a Research Scholar at NYU's
+        <a href="https://www.takayabe.net/" target="_blank" rel="noopener">Resilient Urban Networks Lab</a>,
+        in the Center for Urban Science and Progress at the Tandon School of Engineering,
+        advised by Prof. Takahiro Yabe.
+      </p>
+      <p>
+        As we face new challenges such as AI, climate change and pandemics, I want to
+        better understand how to be resilient against them as an individual, and find
+        out what needs to be done at the firm, city and national level. In particular,
+        I'm interested in combining individual-level occupational data and mobility
+        data to understand how changes in jobs, tasks, and skills affect our life
+        patterns. My goal is to help individuals better design their careers and
+        lives, as well as help those who lost theirs rebuild.
+      </p>
+      <p>
+        Before research, I spent several years in industry: leading the dark kitchen
+        business and investor relations at Barogo, a Korean last-mile delivery
+        platform, and consulting on international trade strategy at KPMG.
+      </p>
+      <p>
+        You can find my work under <a href="projects.html">Projects</a> and my background
+        in my <a href="cv.html">CV</a>. I'm reachable at
+        <a href="mailto:yh5975@nyu.edu">yh5975@nyu.edu</a> or on
+        <a href="https://www.linkedin.com/in/younghwang9074/" target="_blank" rel="noopener">LinkedIn</a>.
+      </p>
+    </main>
+  </div>
 
   <footer>
-    <div class="container">
-      <p>© 2026 Andrew Hwang</p>
-    </div>
+    <p>© 2026 Andrew Hwang</p>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 
 </html>

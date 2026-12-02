@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV - Andrew Hwang</title>
+  <link rel="stylesheet" href="styles.css?v=3" />
+  <script>
+    (function () {
+      var s = localStorage.getItem('darkMode');
+      var dark = s !== null ? s === 'true' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (dark) document.documentElement.classList.add('dark');
+    })();
+  </script>
+</head>
+
+<body>
+  <header id="site-header">
+    <nav class="header-inner">
+      <a href="index.html" class="site-name">Andrew Hwang</a>
+      <a href="projects.html">Projects</a>
+      <a href="cv.html" class="current">CV</a>
+      <button id="dark-toggle" aria-label="Toggle dark mode">
+        <span class="toggle-icon">◐</span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <img src="profile.png" alt="Andrew Hwang" class="profile-photo" />
+      <div class="sidebar-text">
+        <h3 class="author-name">Andrew Hwang</h3>
+        <p class="author-bio">Research Scholar at NYU</p>
+        <ul class="author-links">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Brooklyn, NY</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7v2h20V7L12 2zM4 11v7h3v-7H4zm6.5 0v7h3v-7h-3zM17 11v7h3v-7h-3zM2 20v2h20v-2H2z"/></svg><a href="https://www.takayabe.net/" target="_blank" rel="noopener">Resilient Urban Networks Lab</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v.4l-10 6.2L2 6.4V6a1 1 0 0 1 1-1zm-1 3.8V18a1 1 0 0 0 1 1h18a1 1 0 0 0 1-1V8.8l-10 6.2-10-6.2z"/></svg><a href="mailto:yh5975@nyu.edu">Email</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zm6.5 0h3.8v1.6h.1c.5-1 1.9-1.9 3.8-1.9 4 0 4.8 2.5 4.8 5.9V21h-4v-5c0-1.3 0-2.9-1.8-2.9s-2.1 1.3-2.1 2.8V21h-4V9.75z"/></svg><a href="https://www.linkedin.com/in/younghwang9074/" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main>
+      <h1>CV</h1>
+      <p class="cv-actions"><a class="btn btn-outline" href="cv.pdf" download="Andrew_Hwang_CV.pdf">Download CV (PDF)</a> <a class="btn btn-outline" href="cv.pdf" target="_blank" rel="noopener">Open in new tab</a></p>
+      <h2>Education</h2>
+      <ul class="item-list">
+        <li>
+          <span class="item-title">M.S. Urban Data Science, New York University</span>
+          <span class="item-meta">2024 – 2026</span>
+          <p class="item-desc">Tandon School of Engineering. Causal inference, urban computing and AI, machine learning for cities, applied data science, GIS.</p>
+        </li>
+        <li>
+          <span class="item-title">B.Com. (Honours) Investment Management, University of Pretoria</span>
+          <span class="item-meta">2009 – 2012</span>
+          <p class="item-desc">Pretoria, South Africa.</p>
+        </li>
+      </ul>
+      <h2>Experience</h2>
+      <ul class="item-list">
+        <li>
+          <span class="item-title">Research Scholar, NYU Resilient Urban Networks Lab</span>
+          <span class="item-meta">2026 – Present</span>
+          <p class="item-desc">Brooklyn, NY. Advisor: Prof. Takahiro Yabe.</p>
+        </li>
+        <li>
+          <span class="item-title">Barogo</span>
+          <span class="item-meta">2019 – 2023</span>
+          <p class="item-desc">Investor Relations Team Lead, Dark Kitchen Business Team Lead, Business Development. Scaled the dark kitchen business from an initial prototype to 7 locations, helping over 80 new restaurants launch and creating approximately 200 jobs. Seoul, South Korea.</p>
+        </li>
+        <li>
+          <span class="item-title">KPMG</span>
+          <span class="item-meta">2017 – 2019</span>
+          <p class="item-desc">Consultant, International Trade and Strategy. Built a SQL-based trade risk diagnosis model and helped defend Korean companies against trade claims in the steel, petrochemical, auto and electronics industries. Seoul, South Korea.</p>
+        </li>
+        <li>
+          <span class="item-title">Samsung Welstory</span>
+          <span class="item-meta">2017</span>
+          <p class="item-desc">Research Assistant, Business Strategy Team. Seongnam, South Korea.</p>
+        </li>
+        <li>
+          <span class="item-title">Republic of Korea Army</span>
+          <span class="item-meta">2013 – 2016</span>
+          <p class="item-desc">Interpretation Officer, 1st Lieutenant. Wonju, South Korea.</p>
+        </li>
+        <li>
+          <span class="item-title">AFRKO Energy</span>
+          <span class="item-meta">2012</span>
+          <p class="item-desc">Research Assistant. Pretoria, South Africa.</p>
+        </li>
+      </ul>
+      <h2>Honors and Awards</h2>
+      <ul class="item-list compact">
+        <li>
+          <span class="item-title">NYU CUSP Scholastic Award (highest GPA in the program)</span>
+          <span class="item-meta">2026</span>
+        </li>
+        <li>
+          <span class="item-title">NYU CUSP Promising Researcher Award</span>
+          <span class="item-meta">2026</span>
+        </li>
+        <li>
+          <span class="item-title">NYU CUSP Experiential Scholarship</span>
+          <span class="item-meta">2025</span>
+        </li>
+        <li>
+          <span class="item-title">NYU CUSP Rising Scholar Scholarship</span>
+          <span class="item-meta">2024</span>
+        </li>
+        <li>
+          <span class="item-title">KPMG Professional of the Year (US Anti-dumping Defense Team)</span>
+          <span class="item-meta">2018</span>
+        </li>
+        <li>
+          <span class="item-title">US Eighth Army Certificate of Commendation</span>
+          <span class="item-meta">2016</span>
+        </li>
+        <li>
+          <span class="item-title">University of Pretoria Certificate of Merit for Leadership</span>
+          <span class="item-meta">2012</span>
+        </li>
+      </ul>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2026 Andrew Hwang</p>
+  </footer>
+
+  <script src="script.js?v=3"></script>
+</body>
+
+</html>
